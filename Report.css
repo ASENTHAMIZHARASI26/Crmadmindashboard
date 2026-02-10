@@ -1,0 +1,60 @@
+*{
+  margin: 0% ;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+.card_chartreport {
+  background-color:#FFFFFF;
+  position: relative;
+  left:100px;
+  top:87px;
+  margin-left: 400px;
+  padding: 20px;
+  border-radius:20px;
+  box-shadow: 0 2px 2px 0 , 0 3px 4px;
+  width: 900px;
+  height: 520px;
+  animation-name:myanimation;
+  animation-duration:5s;
+}
+
+@keyframes myanimation {
+  from { background-color: #181818; }
+  to { background-color:#FFFFFF; }
+}
+
+@media (max-width: 600px) {
+
+  .card_chartreport {
+    width: 95%;
+    height: auto;
+    margin-left: 0;
+    left: 0;
+    top: 20px;
+    padding: 15px;
+    border-radius: 15px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 992px) {
+
+  .card_chartreport {
+    width: 90%;
+    height: auto;
+    margin-left: 20px;
+    left: 0;
+    top: 40px;
+    padding: 20px;
+  }
+}
+@media (min-width: 993px) {
+
+  .card_chartreport {
+    width: 900px;
+    height: 520px;
+    margin-left: 400px;
+    left: 100px;
+    top: 87px;
+  }
+}

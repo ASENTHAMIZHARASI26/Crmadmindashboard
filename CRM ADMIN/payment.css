@@ -1,0 +1,91 @@
+
+.Payment {
+    width: 450px;
+    margin: 20px auto;
+    background: #181818;
+    padding: 20px;
+    border-radius: 10px;
+    color: #fff;;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.Payment h4 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.formbox {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.inp {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+.pay_bt{
+    width:150px;
+    position: relative;
+    left:110px;
+    height: 40px;
+    background-color: blue;
+    color: #fff;
+    border: none;
+}
+@media (max-width: 992px) {
+
+  .Payment {
+    width: 80%;
+    padding: 18px;
+  }
+
+  .pay_bt {
+    width: 100%;
+    left: 0;
+    position: relative;
+  }
+
+}
+@media (max-width: 600px) {
+
+  .Payment {
+    width: 95%;
+    padding: 15px;
+    margin: 15px auto;
+  }
+
+  .Payment h4 {
+    font-size: 18px;
+  }
+
+  .inp {
+    font-size: 14px;
+    padding: 9px;
+  }
+
+  .pay_bt {
+    width: 100%;
+    height: 45px;
+    left: 0;
+    background-color: #00c3ff;
+    font-size: 16px;
+  }
+
+}
+@media (min-width: 1200px) {
+
+  .Payment {
+    width: 500px;
+  }
+
+  .pay_bt {
+    width: 180px;
+    left: 140px;
+  }
+
+}
+

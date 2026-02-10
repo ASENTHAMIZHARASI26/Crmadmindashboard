@@ -1,0 +1,164 @@
+.card_chart{
+    background-color:#FFFFFF;
+    position: relative;
+    top: 240px;
+    left: 130px;
+    margin-left: 400px;
+     padding: 20px;
+  border-radius:20px ;
+  box-shadow: 0 2px 2px 0 , 0 3px 4px ;
+  width: 500px;
+  height: 350px;
+  animation-name:myanimation;
+  animation-duration:5s;
+
+  
+
+  
+}
+@keyframes myanimation{
+    from {background-color: #090983; }
+    to {background-color:#FFFFFF;  }
+}
+
+    p{
+  position: relative;
+  bottom:10px;
+  font-size: 30px;
+  color:#090983;
+      text-align: center;
+      margin-bottom: 15px;
+    font-weight: bold;
+    }
+/* cus_container */
+.cus_container{
+    background-color:#FFFFFF;
+    position: relative;
+   bottom: 122px;
+    margin-left: 950px;
+     padding: 20px;
+  border-radius:20px ;
+  box-shadow: 0 2px 2px 0 , 0 3px 4px ;
+  width: 270px;
+  height: 180px;
+  margin-top: 7px;
+}
+.h6_{
+    font-weight: bold;
+    color:#090983;
+}
+#box{
+    display: flex;
+    margin: 8px;
+    text-transform: capitalize;
+}
+pre{
+    margin-left: 42px;
+    font-weight: 14px;
+}
+h3{
+    margin-left: 20px;
+    font-weight: 400px;
+}
+.card_chart{
+    background-color:#FFFFFF;
+    position: relative;
+    top: 240px;
+    margin-left: 400px;
+    padding: 20px;
+    border-radius:20px;
+    box-shadow: 0 2px 2px 0 , 0 3px 4px;
+    width: 500px;
+    height: 350px;
+    animation-name:myanimation;
+    animation-duration:5s;
+}
+
+.cus_container{
+    background-color:#FFFFFF;
+    position: relative;
+    bottom: 122px;
+    left: 130px;
+    margin-left: 950px;
+    padding: 20px;
+    border-radius:20px;
+    box-shadow: 0 2px 2px 0 , 0 3px 4px;
+    width: 270px;
+    height: 180px;
+    margin-top: 7px;
+}
+
+@media (max-width: 600px) {
+
+  .card_chart {
+    width: 95%;
+    height: auto;
+    margin-left: 0;
+    left: 0;
+    top: 20px;
+  }
+
+  .cus_container {
+    width: 95%;
+    height: auto;
+    margin-left: 0;
+    left: 0;
+    bottom: 0;
+    top: 40px;
+  }
+
+  p {
+    font-size: 20px;
+  }
+}
+
+
+@media (min-width: 601px) and (max-width: 992px) {
+
+  .card_chart {
+    width: 80%;
+    height: auto;
+    margin-left: 100px;
+    left: 0;
+    top: 100px;
+  }
+
+  .cus_container {
+    width: 60%;
+    height: auto;
+    margin-left: 200px;
+    left: 0;
+    bottom: 0;
+    top: 130px;
+  }
+
+  p {
+    font-size: 25px;
+  }
+}
+
+@media (min-width: 993px) {
+
+  .card_chart {
+    width: 500px;
+    height: 350px;
+    margin-left: 400px;
+    left: 130px;
+    top: 240px;
+  }
+
+  .cus_container {
+    width: 270px;
+    height: 180px;
+    margin-left: 950px;
+    left: 130px;
+    bottom: 122px;
+  }
+
+  p {
+    font-size: 30px;
+  }
+}
+
+
+

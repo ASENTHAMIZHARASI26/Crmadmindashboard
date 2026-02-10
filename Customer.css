@@ -1,0 +1,153 @@
+*{
+    margin: 0%   ;
+    padding: 0%  ;
+}
+.tablebox{
+    background-color:#181818;
+    position: relative;
+   bottom: 510px;
+   left:70px;
+    margin-left: 300px;
+     padding: 20px;
+  border-radius:20px ;
+  box-shadow: 0 2px 2px 0 , 0 7px 4px ;
+  width:890px;
+  height: 480px;
+  margin-top: 7px;
+  
+
+}
+
+table{
+    margin-bottom: 20px;
+    margin-left: 7px;
+         
+    
+}
+table th{
+     padding-left: 70px;
+     border-bottom: 1px solid #FFFFFF;
+     align-items: center;
+   
+     
+    
+}
+tbody tr{
+    border-bottom: 1px solid #FFFFFF;
+}
+td{
+    padding-left: 72px;
+    margin-top: 10px;
+    
+}
+span{
+    margin: 14px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* ------------------ Desktop Default ------------------ */
+.tablebox{
+    background-color:#181818;
+    position: relative;
+    bottom: 510px;
+    margin-left: 300px;
+    padding: 20px;
+    border-radius:20px;
+    box-shadow: 0 2px 2px 0 , 0 7px 4px;
+    width: 890px;
+    height: 480px;
+    margin-top: 7px;
+    color: #fff;
+}
+
+table{
+    margin-bottom: 20px;
+    margin-left: 7px;
+}
+
+table th{
+    padding-left: 70px;
+    border-bottom: 1px solid #FFFFFF;
+}
+
+tbody tr{
+    border-bottom: 1px solid #FFFFFF;
+}
+
+td{
+    padding-left: 72px;
+}
+
+span{
+    margin: 14px;
+}
+
+
+@media (max-width: 600px) {
+
+  .tablebox {
+    width: 95%;
+    height: auto;
+    margin-left: 0;
+    left: 0;
+    bottom: 0;
+    padding: 15px;
+    overflow-x: auto;   /* Scroll table */
+  }
+
+  table {
+    width: 100%;
+    margin-left: 0;
+    font-size: 14px;
+  }
+
+  table th,
+  td {
+    padding-left: 15px;
+  }
+}
+
+
+@media (min-width: 601px) and (max-width: 992px) {
+
+  .tablebox {
+    width: 90%;
+    height: auto;
+    margin-left: 40px;
+    left: 0;
+    bottom: 0;
+    padding: 20px;
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  table th,
+  td {
+    padding-left: 30px;
+  }
+}
+
+@media (min-width: 993px) {
+
+  .tablebox {
+    width: 890px;
+    height: 480px;
+    margin-left: 300px;
+    bottom: 510px;
+  }
+
+  table th {
+    padding-left: 70px;
+  }
+
+  td {
+    padding-left: 72px;
+  }
+}

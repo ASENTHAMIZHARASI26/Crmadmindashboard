@@ -1,0 +1,85 @@
+*{
+    margin: 0%   ;
+    padding: 0%  ;
+}
+.Leadsbox{
+background-color:#181818;
+  position: relative;
+  bottom: 510px;
+  margin-left: 350px;
+  padding: 20px;
+  border-radius:20px ;
+  box-shadow: 0 2px 2px 0 , 0 3px 4px ;
+  width:970px;
+  height: 280px;
+  margin-top: 7px;
+}
+.formbox{
+    margin-top: 49px;
+    margin-left: 30px;
+    padding: 7px;
+}
+.inp{
+    border-radius: 10px;
+    width: 210px;
+}
+label{
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+
+  .Leadsbox {
+    width: 95%;
+    height: auto;
+    margin-left: 0;
+    bottom: 0;
+    padding: 15px;
+    border-radius: 15px;
+  }
+
+  .formbox {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .inp {
+    width: 100%;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 992px) {
+
+  .Leadsbox {
+    width: 85%;
+    height: auto;
+    margin-left: 80px;
+    bottom: 0;
+    padding: 20px;
+  }
+
+  .formbox {
+    margin-left: 10px;
+    margin-top: 30px;
+  }
+
+  .inp {
+    width: 80%;
+  }
+}
+
+@media (min-width: 993px) {
+
+  .Leadsbox {
+    width: 970px;
+    height: 280px;
+    margin-left: 350px;
+    bottom: 510px;
+  }
+
+  .inp {
+    width: 210px;
+  }
+}
+
+
+

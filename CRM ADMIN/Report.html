@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Crm Admin Dashboad
+        </title>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width initial-scale=1.0">
+         <link rel="icon" type="imge/x-icon" href="img/logo.png">
+        <!-- CSS LINK -->
+         <link rel="stylesheet" type="text/css" href="index.css">
+         <link rel="stylesheet" type="text/css" href="Revenue.css">
+         <link rel="stylesheet" type="text/css" href ="Customer.css">
+         <link rel="stylesheet" type="text/css" href="Report.css">
+        <!-- fontawesome -->
+         <script src="https://kit.fontawesome.com/0645bf68ac.js" crossorigin="anonymous"></script>
+        <!-- bootstrap -->
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        </head>
+        <body>
+           <!-- side box -->
+            <div class="body_container">
+           <div class="container-side">
+            <header class="logo_head">
+               <h1 class="logo_h1"><img src="img/logo.png" alt="logo" width="55px" height="55" class="logo_img">CRM Admin</h1>
+            
+            </header>
+            <aside class="aside_nav" id="aside_">
+            <ul class="ul_nav">
+                <li><a href="index.html" target="_self" onclick="click_page('Dashboard')"><i class="fa-solid fa-house"></i>Dashbord</a></li>
+                <li><a href="Customer.html" target="_self" onclick="click_page('Customers')"><i class="fa-solid fa-user-group"></i>Customers</a></li>
+                <li><a href="Lead.html" target="_self" onclick="click_page('Lead')"> <i class="fa-solid fa-bullhorn"></i>Lead</a></li>
+                <li><a href="Report.html" target="_self" onclick="click_page('Reports')"><i class="fa-solid fa-chart-simple"></i>Reports</a></li> 
+                <li><a href="payment.html" target="_self" onclick="click_page('Payments')"><i class="fa-solid fa-credit-card"></i>Payment</a></li>
+            </ul>
+            </aside>
+            </div>
+        
+            <div class="card_chartreport ">
+                 <p>Customer Growth</p>
+    <canvas id="myChart"></canvas>
+  </div>
+   </div>
+            </body>
+            <script src="index.js"></script>
+            </html>
